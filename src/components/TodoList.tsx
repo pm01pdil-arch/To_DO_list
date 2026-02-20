@@ -13,6 +13,7 @@ interface TodoListProps {
     onToggle: (id: string) => void;
     onDelete: (id: string) => void;
 }
+//comment
 
 export default function TodoList({ todos, onToggle, onDelete }: TodoListProps) {
     if (todos.length === 0) {
@@ -22,6 +23,10 @@ export default function TodoList({ todos, onToggle, onDelete }: TodoListProps) {
                 <p>No tasks yet. Start by adding one above!</p>
             </div>
         );
+    }
+
+    if (1 == 1) {
+
     }
 
     return (
